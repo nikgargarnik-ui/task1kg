@@ -9,6 +9,7 @@ import java.awt.Graphics;
 import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 import java.awt.geom.Ellipse2D;
+import java.util.Arrays;
 import java.util.List;
 import javax.swing.JPanel;
 import javax.swing.Timer;
@@ -28,7 +29,7 @@ public class DrawingPanel extends JPanel {
 
     public DrawingPanel() {
         setPreferredSize(new Dimension(SceneConfig.WIDTH, SceneConfig.HEIGHT));
-        this.clouds = List.of(
+        this.clouds = Arrays.asList(
                 new Cloud(80, 75, 1.0, 0.35),
                 new Cloud(390, 125, 0.75, 0.22),
                 new Cloud(640, 65, 1.15, 0.40)
