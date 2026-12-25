@@ -1,10 +1,11 @@
 package ui;
 
+import config.SceneConfig;
 import javax.swing.JFrame;
 
 public class MainFrame extends JFrame {
     public MainFrame() {
-        setTitle("Airplane Animation");
+        setTitle(SceneConfig.WINDOW_TITLE);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setResizable(false);
 

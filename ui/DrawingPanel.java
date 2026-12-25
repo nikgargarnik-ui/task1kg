@@ -1,6 +1,6 @@
 package ui;
 
-import java.awt.Color;
+import config.SceneConfig;
 import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
@@ -8,12 +8,9 @@ import java.awt.RenderingHints;
 import javax.swing.JPanel;
 
 public class DrawingPanel extends JPanel {
-    private static final int WIDTH = 800;
-    private static final int HEIGHT = 500;
-
     public DrawingPanel() {
-        setPreferredSize(new Dimension(WIDTH, HEIGHT));
-        setBackground(Color.WHITE);
+        setPreferredSize(new Dimension(SceneConfig.WIDTH, SceneConfig.HEIGHT));
+        setBackground(SceneConfig.SKY_TOP);
     }
 
     @Override
